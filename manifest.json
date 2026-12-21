@@ -1,0 +1,171 @@
+{
+  "id": "tenko.viewer.text",
+  "name": "Text Viewer",
+  "version": "0.4.3",
+  "description": "Search UTF-8 text and source by line, inspect line endings and follow live log updates.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {
+    "publicServices": [
+      "folders.read"
+    ],
+    "requireAll": true,
+    "purpose": "Browse and read files in the folder you choose. Refresh the preview when the file changes.",
+    "folders": [
+      {
+        "id": "source",
+        "label": "Source folder",
+        "access": "read-only"
+      }
+    ]
+  },
+  "contributes": {
+    "widgets": [
+      {
+        "id": "viewer",
+        "label": "Text Viewer",
+        "icon": "file-text",
+        "menus": [
+          "canvas",
+          "panel"
+        ],
+        "size": {
+          "width": 720,
+          "height": 480
+        }
+      }
+    ],
+    "documentViewer": {
+      "widget": "viewer",
+      "format": "text",
+      "maxBytes": 1048576
+    },
+    "settings": {
+      "fields": [
+        {
+          "id": "line-numbers",
+          "type": "boolean",
+          "label": "Show line numbers",
+          "description": "Applies to new previews. An open or restored view keeps its own choices.",
+          "default": false
+        },
+        {
+          "id": "follow-end",
+          "type": "boolean",
+          "label": "Follow end of file",
+          "description": "Applies to new previews. An open or restored view keeps its own choices.",
+          "default": false
+        }
+      ]
+    },
+    "fileHandlers": [
+      {
+        "id": "view-0",
+        "label": "Text Viewer",
+        "icon": "file-text",
+        "widget": "viewer",
+        "match": {
+          "extensions": [
+            ".txt",
+            ".log",
+            ".ts",
+            ".tsx",
+            ".js",
+            ".jsx",
+            ".mjs",
+            ".cjs",
+            ".json5",
+            ".vue",
+            ".svelte",
+            ".py",
+            ".java",
+            ".c",
+            ".h",
+            ".cpp"
+          ]
+        }
+      },
+      {
+        "id": "view-1",
+        "label": "Text Viewer",
+        "icon": "file-text",
+        "widget": "viewer",
+        "match": {
+          "extensions": [
+            ".hpp",
+            ".cs",
+            ".go",
+            ".rs",
+            ".rb",
+            ".php",
+            ".swift",
+            ".kt",
+            ".scala",
+            ".lua",
+            ".r",
+            ".pl",
+            ".sh",
+            ".bash",
+            ".zsh",
+            ".ps1"
+          ]
+        }
+      },
+      {
+        "id": "view-2",
+        "label": "Text Viewer",
+        "icon": "file-text",
+        "widget": "viewer",
+        "match": {
+          "extensions": [
+            ".bat",
+            ".cmd",
+            ".gradle",
+            ".makefile",
+            ".dockerfile",
+            ".sql",
+            ".css",
+            ".scss",
+            ".sass",
+            ".less",
+            ".xml",
+            ".yaml",
+            ".yml",
+            ".toml",
+            ".ini",
+            ".cfg"
+          ]
+        }
+      },
+      {
+        "id": "view-3",
+        "label": "Text Viewer",
+        "icon": "file-text",
+        "widget": "viewer",
+        "match": {
+          "extensions": [
+            ".conf"
+          ]
+        }
+      }
+    ],
+    "orchestration": {
+      "intent": "text-viewer",
+      "description": "Read plain text or source by line, find text, inspect line endings or follow a log file.",
+      "keywords": [
+        "text viewer",
+        "plain text",
+        "log file",
+        "line endings",
+        "follow log",
+        "view source file",
+        "txt file"
+      ],
+      "domains": [
+        "documents",
+        "vault"
+      ]
+    }
+  }
+}
