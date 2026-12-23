@@ -1,4 +1,6 @@
 {
+  "activation": {"fileExtensions": [".txt", ".log", ".ts", ".tsx", ".js", ".jsx", ".mjs", ".cjs", ".json5", ".vue", ".svelte", ".py", ".java", ".c", ".h", ".cpp", ".hpp", ".cs", ".go", ".rs", ".rb", ".php", ".swift", ".kt", ".scala", ".lua", ".r", ".pl", ".sh", ".bash", ".zsh", ".ps1", ".bat", ".cmd", ".gradle", ".makefile", ".dockerfile", ".sql", ".css", ".scss", ".sass", ".less", ".xml", ".yaml", ".yml", ".toml", ".ini", ".cfg", ".conf"]},
+  "services": {"required": ["settings", "document"], "optional": ["undo", "history"]},
   "settings": {
     "fields": [
       {

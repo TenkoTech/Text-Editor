@@ -1,7 +1,7 @@
 {
   "schema": "tenko.public-plugin/v1",
   "id": "tenko.viewer.text",
-  "tag": "v0.4.3",
+  "tag": "v0.4.4",
   "files": [
     {
       "path": ".gitattributes",
@@ -26,12 +26,12 @@
     {
       "path": "README.md",
       "bytes": 2228,
-      "sha256": "9a5832b7c8604656edc6efe8bbe3352d7c46abad403cc177127c3d312e2c16c5"
+      "sha256": "149d11787b05ed20e3929ff6996e0c4bdb76d2a739dd487294e8c694bca6b8a8"
     },
     {
       "path": "manifest.json",
-      "bytes": 3794,
-      "sha256": "696cd67b022cf6d04c950b0ea18174d1d38491ac853b2c75cd8a3b419e6eece0"
+      "bytes": 4683,
+      "sha256": "55ae62f3ba9863c2ddb6f47b86feb0d3d51cfa83f66636f0f06032783c634417"
     },
     {
       "path": "sdk/Cargo.toml",
@@ -55,8 +55,8 @@
     },
     {
       "path": "viewer.json",
-      "bytes": 1491,
-      "sha256": "575fc27043e30e6bfbbf4364f486ee74d0ff66cafbc1ade45ba590b1e30a2ee5"
+      "bytes": 2024,
+      "sha256": "cadead2181ad34c7c49345013ee938d3024afe60e62ebb05eefcba11aefd7c23"
     },
     {
       "path": "wit/public-services-v1.wit",
@@ -71,14 +71,14 @@
   ],
   "assets": [
     {
-      "path": "8b8ba11d5c30643e7b3166d28167c6efb0a293d49bf5e72ce2682b514ab62523.json",
-      "bytes": 55133,
-      "sha256": "8b8ba11d5c30643e7b3166d28167c6efb0a293d49bf5e72ce2682b514ab62523"
+      "path": "cfcb21e735f4bd2e29e3444d3ef1e25f6f15fe9256bc54dce8475dfd812801a0.json",
+      "bytes": 56852,
+      "sha256": "cfcb21e735f4bd2e29e3444d3ef1e25f6f15fe9256bc54dce8475dfd812801a0"
     },
     {
-      "path": "tenko.viewer.text-0.4.3.tar.gz",
-      "bytes": 122430,
-      "sha256": "017e233c9d5f1b45b7f93db8e81ca58e64f1a40f638fd9e66146398e061793b6"
+      "path": "tenko.viewer.text-0.4.4.tar.gz",
+      "bytes": 122840,
+      "sha256": "98924eb216a472b7df41b05ff2c902fae3948b701d2278255bad5a5266bf8010"
     }
   ]
 }
